@@ -1,1 +1,1 @@
-[[<- Back|Home]]
+© Advanced HUD Manager  
