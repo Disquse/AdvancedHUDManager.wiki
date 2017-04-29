@@ -1,1 +1,1 @@
-**How to build:** [[build|check this page]]
+**How to build:** [[check this page|build]]
