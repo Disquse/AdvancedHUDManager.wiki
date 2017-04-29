@@ -1,2 +1,1 @@
----
-**[[<- Back|Home]]**
+[[<- Back|Home]]
