@@ -1,1 +1,1 @@
-© Advanced HUD Manager  
+2017 © Advanced HUD Manager  
